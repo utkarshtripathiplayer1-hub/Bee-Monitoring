@@ -61,7 +61,7 @@ Bees are among the most important pollinators on Earth. This project aims to sup
 
 <tr>
 <td><b>Utkarsh Tripathi</b></td>
-<td>Team Lead & Developer</td>
+<td>Team Lead ( Hardware Developer )</td>
 </tr>
 
 <tr>
